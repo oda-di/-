@@ -17,8 +17,12 @@
 - [Хаешки становятся супер-большими, когда ударяются об стену](#хаешки-становятся-супер-большими-когда-ударяются-об-стену)
 - [Спавн бета-макета второго даста. Прописывать, когда играешь на dust2](#спавн-бета-макета-второго-даста-прописывать-когда-играешь-на-dust2)
 - [Куб, который можно перетаскивать, с помощью команды (ent\_grab -toggle)](#куб-который-можно-перетаскивать-с-помощью-команды-ent_grab--toggle)
-
-
+- [ВХ скелетон](https://github.com/svitikdei/-/tree/patch-3?tab=readme-ov-file#%D0%B2%D1%85-%D1%81%D0%BA%D0%B5%D0%BB%D0%B5%D1%82%D0%BE%D0%BD)
+- [Збільшити-зменшити персонажа](https://github.com/svitikdei/-/tree/patch-3?tab=readme-ov-file#%D0%B7%D0%B1%D1%96%D0%BB%D1%8C%D1%88%D0%B8%D1%82%D0%B8-%D0%B7%D0%BC%D0%B5%D0%BD%D1%88%D0%B8%D1%82%D0%B8-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0)
+- [Инвизака](https://github.com/svitikdei/-/tree/patch-3?tab=readme-ov-file#%D0%B8%D0%BD%D0%B2%D0%B8%D0%B7%D0%BA%D0%B0)
+- [Мега зевс](https://github.com/svitikdei/-/tree/patch-3?tab=readme-ov-file#%D0%BC%D0%B5%D0%B3%D0%B0-%D0%B7%D0%B5%D0%B2%D1%81)
+- [ХП](https://github.com/svitikdei/-/tree/patch-3?tab=readme-ov-file#%D1%85%D0%BF)
+- 
 ## Заспавнить золотой дигл
 ```
 subclass_create weapon_deagle_prefab {"classname" "weapon_awp" "rendercolor" "255 215 0"}
@@ -199,4 +203,29 @@ ent_create prop_dynamic {"model" "models\props\de_dust\hr_dust\s2_reference_geo\
 ## Куб, который можно перетаскивать, с помощью команды (ent_grab -toggle)
 ```
 ent_create func_pushable {"model" "models\de_inferno\stone_wall_09\cube_test.vmdl"}
+```
+## ВХ скелетон 
+```
+cl_ent_skeleton
+```
+## Збільшити-зменшити персонажа 
+```
+ent_scale
+```
+## Инвизка
+```
+mp_autoteambalance 0
+ent_fire !self alpha 0
+entfire weapon_alpha 0
+```
+## Мега зевс
+```
+subclass_create weapon_negev_prefab {"classname" "weapon_taser" "rendercolor" "255 215 0"}
+```
+## ХП
+```
+buddha 1
+buddha_reset_hp 150
+buddha 0
+
 ```
